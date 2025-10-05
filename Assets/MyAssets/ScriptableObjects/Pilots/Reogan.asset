@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Reogan
+  m_EditorClassIdentifier: 
+  pilotID: 12
+  pilotName: Reo
+  callSign: Fenrir Ghost
+  species: 1
+  gender: 1
+  portraitSprite: {fileID: 21300000, guid: 5285ae6b63958ba4fa4da2e88130ccf0, type: 3}
+  bio: Fiercely independent and valuing his privacy above all, Reo is a master of
+    the digital battlefield. He avoids direct, messy confrontations, preferring to
+    use his skills as a hacker and saboteur to dismantle the enemy's ability to fight
+    from the shadows.
+  preferredRoles: 0600000000000000
+  preferredClasses: 0100000003000000
+  dislikedRole: 3
+  dislikedClasse: 4
+  abilities: []
+  leadership: 8
+  intelligence: 10
+  engineering: 6
+  tactics: 6
+  piloting: 8
+  charisma: 6
+  luck: 2
+  emotions: []
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

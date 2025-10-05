@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a537d46c3809384a961289a349f4fde, type: 3}
+  m_Name: Geothermal_Core
+  m_EditorClassIdentifier: 
+  reactorName: Standard Geothermal Core
+  reactorSprite: {fileID: 21300000, guid: 52b63b954e1aa194fb51337b0365433f, type: 3}
+  reactorDescription: A volatile core that really is just contained planet's core
+    at an enormous pressure, it vents superheated planetary matter. It performs optimally
+    when running dangerously hot, rewarding pilots who can surf the very edge of
+    an overheat. Its shutdown procedure is a violent, self-damaging emergency vent.
+  reactorType: 5
+  maxTemperature: 8500
+  criticalTemperature: 9500
+  heatBonusPoint: 1
+  heatGenerationRate: 1.2
+  heatScalingFactor: 0
+  passiveCoolingRate: 80
+  passiveCoolingDelay: 2.5
+  manualVentRate: 400
+  shutdownCoolingRate: 1000
+  shutdownHeatVentAmount: 0
+  manualVentHeatAmount: 100
+  manualVentDuration: 4
+  manualVentCooldown: 10
+  overheatDelay: 2
+  shutdownDelay: 2
+  shutdownCooldown: 10
+  recoveryCondition: 0
+  criticalDelay: 3
+  meltdownDelay: 0.5
+  typeModifiers:
+    boostHeatMultiplier: 1
+    shieldHeatMultiplier: 1
+    weaponHeatMultiplier: 1
+    abilityHeatMultiplier: 1
+  meltdownDeathColor: {r: 1, g: 0.7325124, b: 0, a: 1}
+  wreckCooldownColor: {r: 0.2924528, g: 0.1460875, b: 0, a: 1}
+  meltdownDeathMaterialIndex: 1
+  meltdownEffect: {fileID: 4169775102580114741, guid: e5fb36d8697499944a57fe636c4a4a16, type: 3}
+  shipMiniturizesAfterDeath: 0
+  miniaturizationTime: 1
+  wreckCoolTime: 20
+  specialBehaviors:
+  - {fileID: 11400000, guid: ae3bc2774e2499647af3048f5da6d376, type: 2}
+  - {fileID: 11400000, guid: d83bb3c873b21c1418e3929b874364a0, type: 2}

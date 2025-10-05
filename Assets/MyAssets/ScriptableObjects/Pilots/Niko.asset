@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Niko
+  m_EditorClassIdentifier: 
+  pilotID: 8
+  pilotName: Niko
+  callSign: Shirunai
+  species: 0
+  gender: 0
+  portraitSprite: {fileID: 21300000, guid: b3bec1a8af23ce441af1777609c87f79, type: 3}
+  bio: An artisan engineer who believes combat should be an art form. Niko designs
+    and pilots her own elegant, high-performance ships. She is highly competitive
+    and uses her mastery of speed and misdirection to outmaneuver and outsmart her
+    opponents, making victory look effortless.
+  preferredRoles: 0000000001000000
+  preferredClasses: 0100000002000000
+  dislikedRole: 4
+  dislikedClasse: 4
+  abilities: []
+  leadership: 7
+  intelligence: 9
+  engineering: 10
+  tactics: 6
+  piloting: 8
+  charisma: 7
+  luck: 3
+  emotions:
+  - emotion: 0
+    sprite: {fileID: 0}
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce62361f7e36ea348bfbf1ffcbf92648, type: 3}
+  m_Name: Atomic_Explosion
+  m_EditorClassIdentifier: 
+  explosionEffect: {fileID: 4169775102580114741, guid: 131a1aa04d6f25a4eb1a27570a70ef4c, type: 3}
+  explosionLeftovers: {fileID: 8309225690435312610, guid: a66bab92733a5c24dad509aa4e807d2f, type: 3}
+  shapeType: 0
+  explosionDamage: 150
+  explosionForce: 150
+  followDuration: 1
+  followSpeed: 100
+  shrinkExplosionOnDestroy: 1
+  explosionDuration: 0.2
+  explosionVisualScale: 1
+  explosionGrowthTime: 0.2
+  explosionDyingTime: 1
+  explosionDissipateMutliplier: 1.2
+  shrinkEffectOnDestroy: 1
+  effectDuration: 30
+  effectRadius: 3
+  effectGrowthTime: 0.3
+  effectDyingTime: 5
+  effectDissipateMutliplier: 1
+  explosionHitRadius: 17
+  boxDimensions: {x: 0, y: 0}
+  polygonShapePrefab: {fileID: 0}
+  stages: 1
+  stageInterval: 0
+  stageMultiplier: 1
+  stageRadius: 1

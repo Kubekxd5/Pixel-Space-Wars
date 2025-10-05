@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d23a984dd91abf47a65c7e46c351710, type: 3}
+  m_Name: MainSpaceshipDB
+  m_EditorClassIdentifier: 
+  allFactions:
+  - {fileID: 11400000, guid: 080b3fffae829bb48981ce65bb6a2656, type: 2}
+  - {fileID: 11400000, guid: 7078d56c9ef021c4883350426e463b67, type: 2}
+  - {fileID: 11400000, guid: db32fb745c4a0d1409dfb983a5b1ae94, type: 2}
+  - {fileID: 11400000, guid: 3d321d7369ea29f4ab885e3eaef8f778, type: 2}
+  - {fileID: 11400000, guid: d94c30382a3dc2b4d8f440d7e626a130, type: 2}
+  - {fileID: 11400000, guid: a44f6d830205a7a45bbce80f94b2bbe6, type: 2}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce62361f7e36ea348bfbf1ffcbf92648, type: 3}
+  m_Name: Quantum_Foam
+  m_EditorClassIdentifier: 
+  explosionEffect: {fileID: 3852896908855865853, guid: 0e5bb327a680de346804a7d85b1468ea, type: 3}
+  explosionLeftovers: {fileID: 4337462071036234654, guid: 3c83faa88bc149e4eba0fd4bd02e75f4, type: 3}
+  shapeType: 0
+  explosionDamage: 0
+  explosionForce: 0
+  followDuration: 2
+  followSpeed: 0.5
+  shrinkExplosionOnDestroy: 1
+  explosionDuration: 0.2
+  explosionVisualScale: 0.2
+  explosionGrowthTime: 0.1
+  explosionDyingTime: 60
+  explosionDissipateMutliplier: 10
+  shrinkEffectOnDestroy: 1
+  effectDuration: 0
+  effectRadius: 0.2
+  effectGrowthTime: 0.1
+  effectDyingTime: 1
+  effectDissipateMutliplier: 10
+  explosionHitRadius: 10
+  boxDimensions: {x: 0, y: 0}
+  polygonShapePrefab: {fileID: 0}
+  stages: 1
+  stageInterval: 0
+  stageMultiplier: 1
+  stageRadius: 1

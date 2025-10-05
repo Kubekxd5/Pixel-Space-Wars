@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a230d697fad53499e62061967a1a92, type: 3}
+  m_Name: Antimatter_Heat_Scaling
+  m_EditorClassIdentifier: 
+  clearResidualHeatOnStable: 0
+  stableHeatClearPercentage: 0
+  instantVentOnShutdown: 0
+  pulseEffectOnShutdown: 0
+  violentVentOnShutdown: 0
+  implosionOnCritical: 0
+  massIncreasesInWarning: 0
+  selfDamageInWarning: 0
+  symbioticDebuff: {fileID: 0}
+  heatScalesWithFill: 1
+  passiveCoolingSlowsWithFill: 0
+  hasOptimalHeatZone: 0
+  geothermalBuff: {fileID: 0}
+  usesCryoFuel: 0
+  leechesFromWreckage: 0
+  effectPrefab: {fileID: 0}
+  pulseDuration: 2
+  pulseDamageAmount: 50
+  pulseDamageRate: 10
+  pulseSizeMultiplier: 1.5
+  pulseGrowthTime: 0.2
+  pulseShrinkTime: 0.3
+  pulseShrinkOnDestroy: 0
+  optimalHeatMin: 0
+  optimalHeatMax: 0
+  fireRateBonus: 0

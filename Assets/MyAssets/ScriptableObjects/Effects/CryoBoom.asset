@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce62361f7e36ea348bfbf1ffcbf92648, type: 3}
+  m_Name: CryoBoom
+  m_EditorClassIdentifier: 
+  explosionEffect: {fileID: 8165535433936229336, guid: 69d1db8ef31178b4a9a24a24c2f57b61, type: 3}
+  explosionLeftovers: {fileID: 4337462071036234654, guid: 3c83faa88bc149e4eba0fd4bd02e75f4, type: 3}
+  shapeType: 0
+  explosionDamage: 150
+  explosionForce: 100
+  followDuration: 4
+  followSpeed: 10
+  shrinkExplosionOnDestroy: 1
+  explosionDuration: 0
+  explosionVisualScale: 1.2
+  explosionGrowthTime: 0.2
+  explosionDyingTime: 6
+  explosionDissipateMutliplier: 1.4
+  shrinkEffectOnDestroy: 1
+  effectDuration: 0
+  effectRadius: 3
+  effectGrowthTime: 0.3
+  effectDyingTime: 20
+  effectDissipateMutliplier: 3
+  explosionHitRadius: 17
+  boxDimensions: {x: 0, y: 0}
+  polygonShapePrefab: {fileID: 0}
+  stages: 1
+  stageInterval: 0
+  stageMultiplier: 1
+  stageRadius: 1

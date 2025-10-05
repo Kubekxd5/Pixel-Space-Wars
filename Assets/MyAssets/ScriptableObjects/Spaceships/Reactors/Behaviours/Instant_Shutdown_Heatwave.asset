@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a230d697fad53499e62061967a1a92, type: 3}
+  m_Name: Instant_Shutdown_Heatwave
+  m_EditorClassIdentifier: 
+  hasOptimalHeatZone: 0
+  selfDamageInWarning: 0
+  leechesFromWreckage: 0
+  massIncreasesInWarning: 0
+  usesCryoFuel: 0
+  heatScalesWithFill: 0
+  passiveCoolingSlowsWithFill: 0
+  clearResidualHeatOnStable: 0
+  instantVentOnShutdown: 1
+  violentVentOnShutdown: 0
+  pulseEffectOnShutdown: 0
+  implosionOnCritical: 0
+  geothermalBuff: {fileID: 0}
+  optimalHeatMin: 0
+  optimalHeatMax: 0
+  symbioticDebuff: {fileID: 0}
+  selfDamageRate: 0
+  selfDamageOnViolentVent: 50
+  changeMaterialOnWarning: 0
+  changeMaterialOnShutdown: 0
+  changeMaterialOnCritical: 0
+  warningMaterial: {fileID: 0}
+  shutdownMaterial: {fileID: 0}
+  criticalMaterial: {fileID: 0}
+  effectPrefab: {fileID: 7182979160282324559, guid: 903e6ab9e916e3c489c7766cde1e0a65, type: 3}
+  pulseInterval: 5
+  pulseDuration: 1
+  pulseSizeMultiplier: 2
+  pulseGrowthTime: 0.1
+  pulseShrinkTime: 0.2
+  pulseShrinkOnDestroy: 1
+  stableHeatClearPercentage: 0

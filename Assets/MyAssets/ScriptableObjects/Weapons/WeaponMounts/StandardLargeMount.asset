@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 583f683b953953e4cb7b9b32ef79e85f, type: 3}
+  m_Name: StandardLargeMount
+  m_EditorClassIdentifier: 
+  mountName: StandardLargeMount
+  size: 3
+  isIntegral: 0
+  mountTags:
+  - {fileID: 11400000, guid: 9b079cdc500975d4887f263f5a75f802, type: 2}
+  mass: 12
+  traverseSpeed: 5
+  firingArc: 45
+  arcCenter: 0
+  sensorRange: 0
+  trackingType: 1
+  traverseHeatGeneration: 0

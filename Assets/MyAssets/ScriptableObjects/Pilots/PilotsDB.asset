@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64338ee241a8acf479793f300275e949, type: 3}
+  m_Name: PilotsDB
+  m_EditorClassIdentifier: 
+  pilots:
+  - {fileID: 11400000, guid: c02829faa4c835c4e8bc4fcc467da54d, type: 2}
+  - {fileID: 11400000, guid: 694a125141917f24786891e95f569602, type: 2}
+  - {fileID: 11400000, guid: b3e99c09cfb837247b7e56198a8c7e1d, type: 2}
+  - {fileID: 11400000, guid: 0c6daf6f27742e844ab39fb32b824c74, type: 2}
+  - {fileID: 11400000, guid: faa77456d2018a1478f123c4ee34ff5b, type: 2}
+  - {fileID: 11400000, guid: c640e1f82b566ed4e96d0dbdc7393158, type: 2}
+  - {fileID: 11400000, guid: 86b7aad59fe351d40a57d43b7265c020, type: 2}
+  - {fileID: 11400000, guid: 76a52e127f795b74293b8de46a6c3859, type: 2}
+  - {fileID: 11400000, guid: 330024dd3b8cd3845b1eac431b534905, type: 2}
+  - {fileID: 11400000, guid: 6e8e23a0d10817142bcdc9093a8a9f2b, type: 2}
+  - {fileID: 11400000, guid: 5388bc01eda7d97409a156aca26238b1, type: 2}
+  - {fileID: 11400000, guid: 9da6e3694a0d95440ab1a9f4b840ae00, type: 2}
+  - {fileID: 11400000, guid: 5e78e5df0ca3b3346bee81ba70e4ab98, type: 2}
+  - {fileID: 11400000, guid: 1760285560779a24987efe03bb709ded, type: 2}

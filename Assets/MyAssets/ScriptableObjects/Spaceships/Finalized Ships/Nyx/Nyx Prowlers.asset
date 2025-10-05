@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f3a70128beff304d81ee9a44e4a71a1, type: 3}
+  m_Name: Nyx Prowlers
+  m_EditorClassIdentifier: 
+  factionName: Nyx Prowlers
+  factionLogo: {fileID: 0}
+  representativePilot: {fileID: 11400000, guid: 0c6daf6f27742e844ab39fb32b824c74, type: 2}
+  primaryColor: {r: 0.10588236, g: 0.10588236, b: 0.13725491, a: 1}
+  secondaryColor: {r: 0.89019614, g: 0, b: 0.86274517, a: 1}
+  description: 
+  availableShips:
+  - {fileID: 11400000, guid: d6fca308c1a8c784daea46b0062604f9, type: 2}
+  - {fileID: 11400000, guid: e9fda0982855e4f459df89fccd278586, type: 2}
+  - {fileID: 11400000, guid: 610c441ab90757d49a05002fed4ab4c6, type: 2}
+  - {fileID: 11400000, guid: 529c5c52f49593a49950befcd7696a09, type: 2}
+  - {fileID: 11400000, guid: 48358a7278bbef44aa4759ded2cb436f, type: 2}
+  - {fileID: 11400000, guid: 37cf8df540f9cb5468e0186e6b99597c, type: 2}

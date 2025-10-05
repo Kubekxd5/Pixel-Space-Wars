@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Kubek
+  m_EditorClassIdentifier: 
+  pilotID: 3
+  pilotName: Kubi
+  callSign: Nyx Prowler
+  species: 0
+  gender: 0
+  portraitSprite: {fileID: 21300000, guid: f53aa6f478d98d4499949cd14ef038a1, type: 3}
+  bio: A cheeky and smug ace with an unpredictable streak. Kubi treats combat like
+    a chaotic dance, thriving in the heart of the furball. She is fiercely protective
+    of her squadron, and her playful demeanor vanishes into cold fury the moment
+    a friend is harmed.
+  preferredRoles: 0100000002000000
+  preferredClasses: 0200000003000000
+  dislikedRole: 6
+  dislikedClasse: 0
+  abilities: []
+  leadership: 6
+  intelligence: 7
+  engineering: 6
+  tactics: 8
+  piloting: 8
+  charisma: 7
+  luck: 3
+  emotions: []
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

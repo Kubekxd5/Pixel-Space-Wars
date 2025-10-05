@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Coral
+  m_EditorClassIdentifier: 
+  pilotID: 2
+  pilotName: Coral
+  callSign: Gigangora
+  species: 1
+  gender: 2
+  portraitSprite: {fileID: 21300000, guid: 3aef0700fcd0d3f4ea9c976977cc9735, type: 3}
+  bio: The tallest and kindest member of the fleet, Coral is a gentle giant with
+    a love for giant monsters. In battle, Coral becomes the fleet's immovable guardian,
+    piloting massive, heavily armored ships to shield allies and absorb punishment
+    that would vaporize anyone else.
+  preferredRoles: 0300000005000000
+  preferredClasses: 0400000003000000
+  dislikedRole: 6
+  dislikedClasse: 0
+  abilities: []
+  leadership: 8
+  intelligence: 6
+  engineering: 9
+  tactics: 7
+  piloting: 3
+  charisma: 6
+  luck: 2
+  emotions: []
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

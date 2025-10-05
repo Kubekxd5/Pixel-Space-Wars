@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a537d46c3809384a961289a349f4fde, type: 3}
+  m_Name: Singularity_Engine
+  m_EditorClassIdentifier: 
+  reactorName: Singularity Engine
+  reactorSprite: {fileID: 21300000, guid: 9c7f666a26a2cfa4881c54cec71c530a, type: 3}
+  reactorDescription: A terrifying and highly experimental reactor that contains
+    a stabilized micro-black hole. It boasts the highest heat capacity imaginable,
+    but is a true point of no return. It cannot be shut down, and as it destabilizes,
+    its gravitational pull affects the ship itself. Its collapse is an absolute and
+    inescapable event.
+  reactorType: 4
+  maxTemperature: 10000
+  criticalTemperature: 18000
+  heatBonusPoint: 0
+  heatGenerationRate: 1
+  heatScalingFactor: 0
+  passiveCoolingRate: 500
+  passiveCoolingDelay: 5
+  manualVentRate: 0
+  shutdownCoolingRate: 0
+  shutdownHeatVentAmount: 0
+  manualVentHeatAmount: 0
+  manualVentDuration: 0
+  manualVentCooldown: 0
+  overheatDelay: 9999
+  shutdownDelay: 0
+  shutdownCooldown: 0
+  recoveryCondition: 0
+  criticalDelay: 0.5
+  meltdownDelay: 0
+  typeModifiers:
+    boostHeatMultiplier: 1
+    shieldHeatMultiplier: 1
+    weaponHeatMultiplier: 1
+    abilityHeatMultiplier: 1
+  meltdownDeathColor: {r: 1, g: 1, b: 1, a: 1}
+  wreckCooldownColor: {r: 0, g: 0, b: 0, a: 0}
+  meltdownDeathMaterialIndex: 0
+  meltdownEffect: {fileID: 4169775102580114741, guid: d5bdbc41470dca549a9e6f2758ca8513, type: 3}
+  shipMiniturizesAfterDeath: 1
+  miniaturizationTime: 0.2
+  wreckCoolTime: 0
+  specialBehaviors:
+  - {fileID: 11400000, guid: 252a1012c70bc9b4191aa3749eb7b313, type: 2}
+  - {fileID: 11400000, guid: 7fb1db2eb78d4244e97371b658457b60, type: 2}

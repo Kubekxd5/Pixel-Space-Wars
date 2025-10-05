@@ -1,0 +1,55 @@
+.DarkBlueButton {
+    -unity-background-image-tint-color: rgba(255, 255, 255, 0);
+    background-color: rgba(0, 62, 106, 0.43);
+    color: rgb(0, 205, 255);
+    -unity-font-style: bold;
+    font-size: 22px;
+    -unity-font-definition: url("project://database/Assets/MyAssets/UI%20Toolkit/Fonts/Conthrax-SemiBold.otf?fileID=12800000&guid=ebbab9632db45934f9666d387dbeb422&type=3#Conthrax-SemiBold");
+    -unity-text-outline-color: rgb(0, 141, 229);
+    -unity-text-outline-width: 1px;
+    background-image: none;
+    background-repeat: repeat repeat;
+    background-size: 100% 105%;
+    -unity-slice-scale: 0;
+    -unity-background-scale-mode: stretch-to-fill;
+    background-position-x: center 0;
+    background-position-y: center 0;
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border-left-color: rgb(0, 193, 250);
+    border-right-color: rgb(0, 193, 250);
+    border-top-color: rgb(0, 193, 250);
+    border-bottom-color: rgb(0, 193, 250);
+    margin-top: 5px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+    height: 8%;
+}
+
+.Title {
+    font-size: 50px;
+    color: rgb(0, 198, 255);
+    -unity-font-style: bold;
+    -unity-font-definition: url("project://database/Assets/MyAssets/UI%20Toolkit/Fonts/Conthrax-SemiBold.otf?fileID=12800000&guid=ebbab9632db45934f9666d387dbeb422&type=3#Conthrax-SemiBold");
+    justify-content: flex-end;
+    align-self: center;
+    align-items: center;
+}
+
+.TooltipLabel{
+	position: absolute;
+    display: none; /* Hidden by default */
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    /* Prevent the mouse from interacting with the tooltip itself */
+    picking-mode: ignore; 
+}

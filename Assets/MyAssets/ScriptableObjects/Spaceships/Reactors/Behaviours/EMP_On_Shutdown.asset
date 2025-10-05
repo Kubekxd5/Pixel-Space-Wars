@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a230d697fad53499e62061967a1a92, type: 3}
+  m_Name: EMP_On_Shutdown
+  m_EditorClassIdentifier: 
+  hasOptimalHeatZone: 0
+  selfDamageInWarning: 0
+  leechesFromWreckage: 0
+  massIncreasesInWarning: 0
+  usesCryoFuel: 0
+  heatScalesWithFill: 0
+  passiveCoolingSlowsWithFill: 0
+  clearResidualHeatOnStable: 0
+  instantVentOnShutdown: 0
+  violentVentOnShutdown: 0
+  pulseEffectOnShutdown: 1
+  implosionOnCritical: 0
+  geothermalBuff: {fileID: 0}
+  optimalHeatMin: 0
+  optimalHeatMax: 0
+  symbioticDebuff: {fileID: 0}
+  selfDamageRate: 10
+  selfDamageOnViolentVent: 50
+  changeMaterialOnWarning: 0
+  changeMaterialOnShutdown: 1
+  changeMaterialOnCritical: 0
+  warningMaterial: {fileID: 0}
+  shutdownMaterial: {fileID: 2100000, guid: d68be64fecbf7204cba6100b87890b57, type: 2}
+  criticalMaterial: {fileID: 0}
+  effectPrefab: {fileID: 4824200526599953716, guid: 9506fede40933174680e7505fc4d66bd, type: 3}
+  pulseInterval: 3
+  pulseDuration: 3
+  pulseSizeMultiplier: 2
+  pulseGrowthTime: 0.1
+  pulseShrinkTime: 0.2
+  pulseShrinkOnDestroy: 1
+  stableHeatClearPercentage: 0

@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99050a140e90674788cc40d71c13077, type: 3}
+  m_Name: Wyvern_Exotic
+  m_EditorClassIdentifier: 
+  shipName: Wyvern Exotic
+  shipDescription: 
+  spaceshipSprite: {fileID: 21300000, guid: a1da4d6858828184abc2daad34ad2db3, type: 3}
+  portraitSprite: {fileID: 1557270380, guid: 7e1d2b4044afdcc46a2f007194c700a6, type: 3}
+  shipClass: 5
+  shipRole: 7
+  shipRatio: 1
+  hull:
+    maxHullIntegrity: 0
+    currentHullIntegrity: 0
+    armorDurability: 0
+    maxArmorDurability: 0
+    currentArmorDurability: 0
+    armorRatingTier: 0
+    armorAngle: 0
+    baseRicochetChance: 0
+    armorType: 0
+  shield:
+    maxShieldHP: 0
+    currentShieldHP: 0
+    rechargeRate: 0
+    rechargeDelay: 0
+    heatFactor: 0
+    coverage: 0
+  engine:
+    acceleration: 100
+    maxVelocity: 200
+    minVelocity: 40
+    handbrakeForce: 50
+    handbrakeRampUpTime: 3
+    maxHandbrakeMultiplier: 4
+    maneuverability: 7.5
+    maxAngularVelocity: 80
+    angularDampening: 9
+    boostMultiplier: 1.8
+    boostHeatProduced: 100
+    engineTrails:
+    - trailLocation: {x: -1.7, y: 0, z: 5}
+      engineTrailMaterial: {fileID: 2100000, guid: 03ef13b46ede13644ae00259ed97e532, type: 2}
+      engineTrailPrefab: {fileID: 8792973777560126220, guid: 6a8fc73cba3cb734681ab0c6c27c8b83, type: 3}
+      engineTrailLifetime: 0.5
+      engineTrailWidth: 1.4
+    - trailLocation: {x: 1.7, y: 0, z: 5}
+      engineTrailMaterial: {fileID: 2100000, guid: 03ef13b46ede13644ae00259ed97e532, type: 2}
+      engineTrailPrefab: {fileID: 8792973777560126220, guid: 6a8fc73cba3cb734681ab0c6c27c8b83, type: 3}
+      engineTrailLifetime: 0.5
+      engineTrailWidth: 1.4
+  reactor:
+    baseReactor: {fileID: 11400000, guid: d5b899f35e2b1a2438d227f79d6621d9, type: 2}
+    overrides:
+      overrideMaxTemperature: 1
+      maxTemperatureMultiplier: 1.5
+      overrideCriticalTemperature: 1
+      criticalTemperatureMultiplier: 1.5
+      overrideHeatPointsPerAction: 0
+      heatPointsPerActionMultiplier: 1
+      overrideHeatGenerationRate: 0
+      heatGenerationRateMultiplier: 1
+      overrideHeatScalingFactor: 0
+      heatScalingFactorMultiplier: 1
+      overridePassiveCoolingRate: 0
+      passiveCoolingRateMultiplier: 1
+      overridePassiveCoolingDelay: 0
+      passiveCoolingDelayMultiplier: 1
+      overrideManualVentRate: 0
+      manualVentRateMultiplier: 1
+      overrideShutdownCoolingRate: 0
+      shutdownCoolingRateMultiplier: 1
+      overrideShutdownHeatVentAmount: 0
+      shutdownHeatVentAmountMultiplier: 1
+      overrideOverheatDelay: 0
+      overheatDelayMultiplier: 1
+      overrideShutdownDelay: 0
+      shutdownDelayMultiplier: 1
+      overrideCriticalDelay: 0
+      criticalDelayMultiplier: 1
+      overrideMeltdownDelay: 0
+      meltdownDelayMultiplier: 1
+      overrideBoostHeatMultiplier: 0
+      boostHeatMultiplier: 1
+      overrideShieldHeatMultiplier: 0
+      shieldHeatMultiplier: 1
+      overrideWeaponHeatMultiplier: 0
+      weaponHeatMultiplier: 1
+      overrideAbilityHeatMultiplier: 0
+      abilityHeatMultiplier: 1
+  subsystems:
+    sensorRange: 0
+    sensorResolution: 0
+    scanInterval: 0
+    viewRange: 0
+    targetingRange: 0
+    lockOnTime: 0
+    radarSignature: 0
+  hardpoints:
+  - hardpointName: MainGun
+    mountPosition: {x: 0, y: 4.23, z: 0}
+    mountRotation: {x: 0, y: 0, z: 0}
+    typeOfMount: {fileID: 11400000, guid: 0e17eb50cac1ca745a98ec699c71120e, type: 2}
+    overrideTraverseSpeed: 0
+    overrideFiringArc: 10
+    defaultCore: {fileID: 11400000, guid: c41184335f570764895b5783fa897c16, type: 2}
+  - hardpointName: R_Gun
+    mountPosition: {x: 4.41, y: -1.45, z: 0}
+    mountRotation: {x: 0, y: 0, z: -45}
+    typeOfMount: {fileID: 11400000, guid: b3b439c4b5c374b4e8e82f1865adf296, type: 2}
+    overrideTraverseSpeed: 0
+    overrideFiringArc: 80
+    defaultCore: {fileID: 11400000, guid: b5b92e3196f60564dbd1348a15fccc88, type: 2}
+  - hardpointName: R_Gun
+    mountPosition: {x: -4.41, y: -1.45, z: 0}
+    mountRotation: {x: 0, y: 0, z: 45}
+    typeOfMount: {fileID: 11400000, guid: b3b439c4b5c374b4e8e82f1865adf296, type: 2}
+    overrideTraverseSpeed: 0
+    overrideFiringArc: 80
+    defaultCore: {fileID: 11400000, guid: b5b92e3196f60564dbd1348a15fccc88, type: 2}
+  exoticScale: {x: 1, y: 1}

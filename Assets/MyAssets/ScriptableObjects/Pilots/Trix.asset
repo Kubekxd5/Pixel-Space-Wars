@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Trix
+  m_EditorClassIdentifier: 
+  pilotID: 13
+  pilotName: Trix
+  callSign: Voltex Javelin
+  species: 0
+  gender: 0
+  portraitSprite: {fileID: 21300000, guid: 4d77b7a3f8371ad45a5d295d765ec03c, type: 3}
+  bio: A sweet but chaotic "mad scientist" who treats her ships like dangerously
+    overclocked experiments. Trix channels her hyper-focus into executing perfect,
+    high-velocity strikes with her unstable but incredibly powerful interceptors.
+    For her, if it's not glowing, sparking, and on the verge of exploding, it's not
+    powerful enough.
+  preferredRoles: 0200000000000000
+  preferredClasses: 0000000002000000
+  dislikedRole: 5
+  dislikedClasse: 3
+  abilities: []
+  leadership: 4
+  intelligence: 8
+  engineering: 9
+  tactics: 6
+  piloting: 9
+  charisma: 7
+  luck: 3
+  emotions: []
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

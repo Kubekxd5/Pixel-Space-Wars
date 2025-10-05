@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a537d46c3809384a961289a349f4fde, type: 3}
+  m_Name: Fusion_Reactor
+  m_EditorClassIdentifier: 
+  reactorName: Standard Fusion Core
+  reactorSprite: {fileID: 21300000, guid: 4fb03dc2ac50e0b45a66b788fb85e446, type: 3}
+  reactorDescription: The standard-issue reactor for modern fleets. The Vanguard's
+    fusion core is exceptionally stable, with powerful passive cooling that allows
+    for sustained combat. While reliable, it is not designed to handle sudden, extreme
+    heat spikes.
+  reactorType: 1
+  maxTemperature: 8500
+  criticalTemperature: 11000
+  heatBonusPoint: 0
+  heatGenerationRate: 1
+  heatScalingFactor: 0
+  passiveCoolingRate: 200
+  passiveCoolingDelay: 1.5
+  manualVentRate: 400
+  shutdownCoolingRate: 150
+  shutdownHeatVentAmount: 100
+  manualVentHeatAmount: 250
+  manualVentDuration: 2
+  manualVentCooldown: 10
+  overheatDelay: 6
+  shutdownDelay: 6
+  shutdownCooldown: 10
+  recoveryCondition: 1
+  criticalDelay: 1
+  meltdownDelay: 0.5
+  typeModifiers:
+    boostHeatMultiplier: 1
+    shieldHeatMultiplier: 1
+    weaponHeatMultiplier: 1
+    abilityHeatMultiplier: 1
+  meltdownDeathColor: {r: 1, g: 0, b: 0.97981787, a: 1}
+  wreckCooldownColor: {r: 0.24395186, g: 0, b: 0.33962262, a: 1}
+  meltdownDeathMaterialIndex: 3
+  meltdownEffect: {fileID: 4169775102580114741, guid: a1e9667958226b54389f41d9a785898b, type: 3}
+  shipMiniturizesAfterDeath: 0
+  miniaturizationTime: 1
+  wreckCoolTime: 60
+  specialBehaviors: []

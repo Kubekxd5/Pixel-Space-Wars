@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a537d46c3809384a961289a349f4fde, type: 3}
+  m_Name: Zero_Chamber
+  m_EditorClassIdentifier: 
+  reactorName: Standard Zero Point Chamber
+  reactorSprite: {fileID: 21300000, guid: 2a07de093657c9842b5d847c87d68360, type: 3}
+  reactorDescription: An exotic reactor that taps into quantum vacuum energy. The
+    'Heisenberg' core is incredibly stable and runs ice-cold, but its complex systems
+    cannot be manually vented. Pushing it past its limits triggers an unstable resonance
+    that releases debilitating EMP pulses.
+  reactorType: 3
+  maxTemperature: 9000
+  criticalTemperature: 12000
+  heatBonusPoint: 0
+  heatGenerationRate: 1
+  heatScalingFactor: 0
+  passiveCoolingRate: 400
+  passiveCoolingDelay: 1
+  manualVentRate: 0
+  shutdownCoolingRate: 100
+  shutdownHeatVentAmount: 0
+  manualVentHeatAmount: 0
+  manualVentDuration: 0
+  manualVentCooldown: 0
+  overheatDelay: 3
+  shutdownDelay: 3
+  shutdownCooldown: 1
+  recoveryCondition: 1
+  criticalDelay: 0
+  meltdownDelay: 0.2
+  typeModifiers:
+    boostHeatMultiplier: 1
+    shieldHeatMultiplier: 1
+    weaponHeatMultiplier: 1
+    abilityHeatMultiplier: 1
+  meltdownDeathColor: {r: 0.4456378, g: 0, b: 0.8490566, a: 1}
+  wreckCooldownColor: {r: 1, g: 1, b: 1, a: 0}
+  meltdownDeathMaterialIndex: 6
+  meltdownEffect: {fileID: 4169775102580114741, guid: 2fcc312ac298dcf43b54501e8a73a433, type: 3}
+  shipMiniturizesAfterDeath: 1
+  miniaturizationTime: 0.4
+  wreckCoolTime: 0
+  specialBehaviors:
+  - {fileID: 11400000, guid: 2cea7ce43cb25a24c82436cffb9fd249, type: 2}

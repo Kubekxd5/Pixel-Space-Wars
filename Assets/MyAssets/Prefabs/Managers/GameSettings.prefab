@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &809579697605915984
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4790123479012933878}
+  - component: {fileID: 5136420338978879875}
+  - component: {fileID: 7449119419954953743}
+  m_Layer: 0
+  m_Name: GameSettings
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4790123479012933878
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 809579697605915984}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 45.167423, y: 4.3493447, z: -8.433136}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5136420338978879875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 809579697605915984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  GlobalObjectIdHash: 2810639470
+  InScenePlacedSourceGlobalObjectIdHash: 0
+  DeferredDespawnTick: 0
+  Ownership: 1
+  AlwaysReplicateAsRoot: 0
+  SynchronizeTransform: 1
+  ActiveSceneSynchronization: 0
+  SceneMigrationSynchronization: 1
+  SpawnWithObservers: 1
+  DontDestroyWithOwner: 0
+  AutoObjectParentSync: 1
+  SyncOwnerTransformWhenParented: 1
+  AllowOwnerToParent: 0
+--- !u!114 &7449119419954953743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 809579697605915984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b42f9303d3fbbaa43b252cd6a74f946f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShowTopMostFoldoutHeaderGroup: 1
+  _profile3v3:
+    SendRate: 2
+    PositionSpeed: 18
+    RotationSpeed: 18
+    ErrorThreshold: 0.02
+    LargeErrorThreshold: 0.8
+    LargeErrorCorrectionMultiplier: 3
+  _profile4v4:
+    SendRate: 2
+    PositionSpeed: 16
+    RotationSpeed: 16
+    ErrorThreshold: 0.03
+    LargeErrorThreshold: 1
+    LargeErrorCorrectionMultiplier: 2.5
+  _profile5v5:
+    SendRate: 3
+    PositionSpeed: 15
+    RotationSpeed: 15
+    ErrorThreshold: 0.05
+    LargeErrorThreshold: 1.2
+    LargeErrorCorrectionMultiplier: 2.5
+  _profile6v6:
+    SendRate: 4
+    PositionSpeed: 14
+    RotationSpeed: 14
+    ErrorThreshold: 0.08
+    LargeErrorThreshold: 1.4
+    LargeErrorCorrectionMultiplier: 2
+  _profile7v7:
+    SendRate: 5
+    PositionSpeed: 12
+    RotationSpeed: 12
+    ErrorThreshold: 0.1
+    LargeErrorThreshold: 1.6
+    LargeErrorCorrectionMultiplier: 2
+  _profile8v8:
+    SendRate: 6
+    PositionSpeed: 10
+    RotationSpeed: 10
+    ErrorThreshold: 0.15
+    LargeErrorThreshold: 2
+    LargeErrorCorrectionMultiplier: 2

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f3a70128beff304d81ee9a44e4a71a1, type: 3}
+  m_Name: Arctic Foxes
+  m_EditorClassIdentifier: 
+  factionName: Arctic Foxes
+  factionLogo: {fileID: 0}
+  representativePilot: {fileID: 11400000, guid: 694a125141917f24786891e95f569602, type: 2}
+  primaryColor: {r: 1, g: 1, b: 1, a: 1}
+  secondaryColor: {r: 0, g: 0.98021173, b: 1, a: 1}
+  description: 
+  availableShips:
+  - {fileID: 11400000, guid: a59cb415579556d4bb4aa40be1b5bb44, type: 2}
+  - {fileID: 11400000, guid: 3eaccaa61dae6ed4eb441c2264a545f7, type: 2}
+  - {fileID: 11400000, guid: d4ece2f2c57dbab4f952704e089f0944, type: 2}
+  - {fileID: 11400000, guid: 6d8fb86debe0ce44b9fbbb13f25f4273, type: 2}
+  - {fileID: 11400000, guid: ade5b01769f8f5544871dbf9e9ea9c35, type: 2}
+  - {fileID: 11400000, guid: e056dbbff7b245240b93a2df94614cf7, type: 2}

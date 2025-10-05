@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99050a140e90674788cc40d71c13077, type: 3}
+  m_Name: Crown
+  m_EditorClassIdentifier: 
+  shipName: Crown
+  pilotName: 7
+  spaceshipSprite: {fileID: 1374604338, guid: 7a92c78a255099a4e89b8ebde6fdeaa0, type: 3}
+  portraitSprite: {fileID: 1374604338, guid: 7a92c78a255099a4e89b8ebde6fdeaa0, type: 3}
+  shipClass: 2
+  shipRole: 1
+  shipRatio: 6
+  hull:
+    maxHullIntegrity: 0
+    currentHullIntegrity: 0
+    armorDurability: 0
+    maxArmorDurability: 0
+    currentArmorDurability: 0
+    armorRatingTier: 0
+    armorAngle: 0
+    baseRicochetChance: 0
+    armorType: 0
+  shield:
+    maxShieldHP: 0
+    currentShieldHP: 0
+    rechargeRate: 0
+    rechargeDelay: 0
+    heatFactor: 0
+    coverage: 0
+  engine:
+    acceleration: 140
+    maxVelocity: 220
+    minVelocity: 80
+    handbrakeForce: 40
+    handbrakeRampUpTime: 2.5
+    maxHandbrakeMultiplier: 3
+    maneuverability: 6
+    maxAngularVelocity: 80
+    angularDampening: 4
+    boostMultiplier: 1.6
+    boostHeatProduced: 60
+    engineTrailMaterial: {fileID: 2100000, guid: a1087ee9c0c94994098147c474f13be9, type: 2}
+    engineTrailLifetime: 1.5
+    engineTrailWidth: 1
+  reactor:
+    reactorTier: 0
+    maxTemperature: 0
+    currentTemperature: 0
+    ventRate: 0
+    overheatCooldown: 0
+  subsystems:
+    sensorRange: 0
+    sensorResolution: 0
+    scanInterval: 0
+    viewRange: 0
+    targetingRange: 0
+    lockOnTime: 0
+    radarSignature: 0

@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a537d46c3809384a961289a349f4fde, type: 3}
+  m_Name: Antimatter_Core
+  m_EditorClassIdentifier: 
+  reactorName: Standard Antimatter Core
+  reactorSprite: {fileID: 21300000, guid: cf34f1f0942f81d41b5adedd94d63de7, type: 3}
+  reactorDescription: A high-risk, high-reward reactor that taps into matter-antimatter
+    annihilation. The 'Havoc' core boasts an immense heat capacity but becomes exponentially
+    more volatile as its temperature rises. Mismanagement is not an option; it is
+    a death sentence for the pilot and anyone nearby.
+  reactorType: 2
+  maxTemperature: 9000
+  criticalTemperature: 10000
+  heatBonusPoint: 0
+  heatGenerationRate: 1
+  heatScalingFactor: 3
+  passiveCoolingRate: 100
+  passiveCoolingDelay: 3
+  manualVentRate: 250
+  shutdownCoolingRate: 400
+  shutdownHeatVentAmount: 2000
+  manualVentHeatAmount: 3000
+  manualVentDuration: 3
+  manualVentCooldown: 15
+  overheatDelay: 1
+  shutdownDelay: 2
+  shutdownCooldown: 25
+  recoveryCondition: 1
+  criticalDelay: 1.5
+  meltdownDelay: 0
+  typeModifiers:
+    boostHeatMultiplier: 1
+    shieldHeatMultiplier: 1
+    weaponHeatMultiplier: 1
+    abilityHeatMultiplier: 1
+  meltdownDeathColor: {r: 1, g: 0, b: 0.19607843, a: 1}
+  wreckCooldownColor: {r: 0.3137255, g: 0, b: 0, a: 1}
+  meltdownDeathMaterialIndex: 5
+  meltdownEffect: {fileID: 4169775102580114741, guid: 44557b486f0857b4a94b6f56144f430b, type: 3}
+  shipMiniturizesAfterDeath: 0
+  miniaturizationTime: 1
+  wreckCoolTime: 40
+  specialBehaviors:
+  - {fileID: 11400000, guid: b4551668b45ed61498a180a9dbcaedcb, type: 2}

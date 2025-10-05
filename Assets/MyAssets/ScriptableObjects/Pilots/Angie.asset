@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Angie
+  m_EditorClassIdentifier: 
+  pilotID: 0
+  pilotName: Angie
+  callSign: Manticore
+  species: 0
+  gender: 0
+  portraitSprite: {fileID: 21300000, guid: 28068fca79db4d040abdbf798ef8168e, type: 3}
+  bio: Loud, grumpy, and perpetually unimpressed, Angie is a weapons aficionado who
+    lives for the thrill of close-quarters brawling. She has a deep distrust for
+    automated systems, preferring to manually control every aspect of her over-gunned
+    ships. While abrasive, her offensive fury is a shield for those she cares for.
+  preferredRoles: 0100000003000000
+  preferredClasses: 0300000002000000
+  dislikedRole: 5
+  dislikedClasse: 0
+  abilities: []
+  leadership: 3
+  intelligence: 4
+  engineering: 7
+  tactics: 10
+  piloting: 8
+  charisma: 3
+  luck: 7
+  emotions: []
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

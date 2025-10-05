@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57eaa14b99e44024aa468e465573ebbe, type: 3}
+  m_Name: Roles_MainDB
+  m_EditorClassIdentifier: 
+  roleEntries:
+  - role: 0
+    roleIcon: {fileID: 2075258714, guid: 7e1d2b4044afdcc46a2f007194c700a6, type: 3}
+    description: The ultimate scout. It's incredibly agile, and nearly invisible,
+      but will be vaporized if looked at. A pure infiltrator
+    modifierSO: {fileID: 11400000, guid: 7a5c837641366134dabb4a59ec020934, type: 2}
+  - role: 1
+    roleIcon: {fileID: 1758848939, guid: 7e1d2b4044afdcc46a2f007194c700a6, type: 3}
+    description: The perfect, balanced dogfighter that defines the baseline for combat.
+    modifierSO: {fileID: 11400000, guid: e35cead7da57e564e8a206e0dc48045c, type: 2}
+  - role: 2
+    roleIcon: {fileID: -163857438, guid: 7e1d2b4044afdcc46a2f007194c700a6, type: 3}
+    description: The fastest thing in the game, but extremely fragile. It's a pure
+      glass cannon for high-skill players.
+    modifierSO: {fileID: 11400000, guid: bbe9629f2bee81341a389ac3ea1dca91, type: 2}
+  - role: 3
+    roleIcon: {fileID: 899089192, guid: 7e1d2b4044afdcc46a2f007194c700a6, type: 3}
+    description: A mobile siege platform. Impossibly slow, with massive health and
+      armor, and capable of mounting the game's largest spinal cannons.
+    modifierSO: {fileID: 11400000, guid: def456b581e3f5844b2b949fb993f44f, type: 2}
+  - role: 4
+    roleIcon: {fileID: -1793484542, guid: 7e1d2b4044afdcc46a2f007194c700a6, type: 3}
+    description: A large, high-value target that can launch multiple wings of drones
+      but requires a dedicated escort.
+    modifierSO: {fileID: 11400000, guid: 9de401cd4cb85214b9ae11f9a2ebdbee, type: 2}
+  - role: 5
+    roleIcon: {fileID: 126202321, guid: 7e1d2b4044afdcc46a2f007194c700a6, type: 3}
+    description: 'A fleet''s engineer. It''s slow and stays in the backline, but
+      its support capabilities are not to be ignored. '
+    modifierSO: {fileID: 11400000, guid: 21f9c423948c0c741b008379a555af96, type: 2}
+  - role: 6
+    roleIcon: {fileID: 294879991, guid: 7e1d2b4044afdcc46a2f007194c700a6, type: 3}
+    description: 'The ultimate "gremlin." An impossibly fast E-War ship that zips
+      around the battlefield, disabling engines and draining shields before vanishing. '
+    modifierSO: {fileID: 11400000, guid: a285eade492094349bf33d7b5af2d5db, type: 2}
+  - role: 7
+    roleIcon: {fileID: 1557270380, guid: 7e1d2b4044afdcc46a2f007194c700a6, type: 3}
+    description: It has no special modifiers, it can be anything you want. Its You
+      who gives him his purpose.
+    modifierSO: {fileID: 11400000, guid: 4d16766c2af3dac4abaa55c9512e31ac, type: 2}

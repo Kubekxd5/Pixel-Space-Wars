@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 288257ce339752e428d4f98e286980a2, type: 3}
+  m_Name: TestProjectile
+  m_EditorClassIdentifier: 
+  projectileName: Standard Pellet
+  projectilePrefab: {fileID: 1415664550873383870, guid: d70d541475da07c44a7bd15dbf75042f, type: 3}
+  muzzleVelocity: 10
+  lifetime: 10
+  thrust: 0
+  impactEffectPrefab: {fileID: 7182979160282324559, guid: 04fc46bc0fe9ed74eb13692df47ec659, type: 3}
+  impactExplosion: {fileID: 0}
+  explosionTrigger: 0
+  damageMultiplier: 1
+  armorPiercingTier: 1
+  impactNormalization: 0
+  bleedthroughModifier: 0
+  canBeShotDown: 0
+  health: 1
+  homingStrength: 0
+  lockOnDelay: 0.5
+  maxChainBounces: 0
+  chainSeekRadius: 0
+  damageFalloffPerBounce: 0

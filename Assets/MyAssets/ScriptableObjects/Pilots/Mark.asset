@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Mark
+  m_EditorClassIdentifier: 
+  pilotID: 4
+  pilotName: Marki
+  callSign: Wyvern
+  species: 0
+  gender: 0
+  portraitSprite: {fileID: 21300000, guid: 105258dd731b006498fee32d4a58140f, type: 3}
+  bio: A disciplined soldier with a fiery spirit, Marki believes in the military
+    doctrine of overwhelming force. She treats her ships like draconic beasts of
+    war, preferring heavily armored hulls and the biggest guns available to methodically
+    dismantle any opposition.
+  preferredRoles: 0100000003000000
+  preferredClasses: 0400000003000000
+  dislikedRole: 4
+  dislikedClasse: 0
+  abilities: []
+  leadership: 7
+  intelligence: 6
+  engineering: 7
+  tactics: 9
+  piloting: 5
+  charisma: 5
+  luck: 6
+  emotions: []
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

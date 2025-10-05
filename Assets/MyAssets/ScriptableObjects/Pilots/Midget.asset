@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Midget
+  m_EditorClassIdentifier: 
+  pilotID: 6
+  pilotName: Migey
+  callSign: Nightshade
+  species: 0
+  gender: 1
+  portraitSprite: {fileID: 21300000, guid: 72d4f736ccb820f45ac0ccb7f8030c97, type: 3}
+  bio: Shy but possessing an unbreakable will, Midget is a master tactician who commands
+    from the safety of his heavily armored command ship. Due to a physical ailment,
+    he avoids high-G combat, instead projecting his will across the battlefield through
+    a squadron of advanced drones, which he commands with flawless precision.
+  preferredRoles: 0400000005000000
+  preferredClasses: 0400000003000000
+  dislikedRole: 3
+  dislikedClasse: 3
+  abilities: []
+  leadership: 5
+  intelligence: 10
+  engineering: 7
+  tactics: 9
+  piloting: 1
+  charisma: 6
+  luck: 4
+  emotions: []
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

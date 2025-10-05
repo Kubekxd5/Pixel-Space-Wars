@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Nythi
+  m_EditorClassIdentifier: 
+  pilotID: 10
+  pilotName: Tobi
+  callSign: Omen Seeker
+  species: 2
+  gender: 0
+  portraitSprite: {fileID: 21300000, guid: 420657c0463df56449481f45f2475989, type: 3}
+  bio: A friendly scholar obsessed with the universe's most profound and terrifying
+    mysteries. Toba pilots unique vessels powered by arcane technology, capable of
+    manipulating gravity and spacetime itself. She controls the battlefield by breaking
+    the very laws of physics.
+  preferredRoles: 0600000001000000
+  preferredClasses: 0200000003000000
+  dislikedRole: 0
+  dislikedClasse: 0
+  abilities: []
+  leadership: 6
+  intelligence: 10
+  engineering: 8
+  tactics: 8
+  piloting: 4
+  charisma: 7
+  luck: 2
+  emotions: []
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

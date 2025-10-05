@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce62361f7e36ea348bfbf1ffcbf92648, type: 3}
+  m_Name: Cascade_Explosion
+  m_EditorClassIdentifier: 
+  explosionEffect: {fileID: 6901134252623067304, guid: 8f379885f53de714fa50df359f0ea56f, type: 3}
+  explosionLeftovers: {fileID: 0}
+  shapeType: 0
+  explosionDamage: 100
+  explosionForce: 100
+  followDuration: 0
+  followSpeed: 0
+  shrinkExplosionOnDestroy: 0
+  explosionDuration: 1.1
+  explosionVisualScale: 1.3
+  explosionGrowthTime: 0.1
+  explosionDyingTime: 0.2
+  explosionDissipateMutliplier: 0
+  shrinkEffectOnDestroy: 0
+  effectDuration: 0
+  effectRadius: 0
+  effectGrowthTime: 0
+  effectDyingTime: 0
+  effectDissipateMutliplier: 0
+  explosionHitRadius: 3
+  boxDimensions: {x: 0, y: 0}
+  polygonShapePrefab: {fileID: 0}
+  stages: 6
+  stageInterval: 0.08
+  stageMultiplier: 1.15
+  stageRadius: 4

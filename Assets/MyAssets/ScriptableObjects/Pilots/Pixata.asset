@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22ba7b072fff44242800103acf0acab8, type: 3}
+  m_Name: Pixata
+  m_EditorClassIdentifier: 
+  pilotID: 11
+  pilotName: Pixata
+  callSign: Axiom
+  species: 3
+  gender: 2
+  portraitSprite: {fileID: 21300000, guid: 373d502266eaafa479ebeee9d7aa3c0f, type: 3}
+  bio: A fully sentient AI whose purpose is to observe, analyze, and archive. Pixata
+    approaches combat as a statistical probability engine, providing perfect real-time
+    data to its allies and engaging only when victory is the logical certainty. It
+    is the ultimate information warfare specialist.
+  preferredRoles: 0000000006000000
+  preferredClasses: 0000000001000000
+  dislikedRole: 3
+  dislikedClasse: 3
+  abilities: []
+  leadership: 1
+  intelligence: 10
+  engineering: 8
+  tactics: 8
+  piloting: 8
+  charisma: 1
+  luck: 8
+  emotions: []
+  fullBodySprite: {fileID: 0}
+  background: {fileID: 0}

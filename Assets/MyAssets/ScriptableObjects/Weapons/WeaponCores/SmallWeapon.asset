@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a83a705e7ff4d748998e628863a2c5b, type: 3}
+  m_Name: SmallWeapon
+  m_EditorClassIdentifier: 
+  weaponName: Small Test Weapon
+  weaponVisualPrefab: {fileID: 5242864273303293662, guid: c1ea6650573951441b9e294cfdcecc47, type: 3}
+  weaponDescription: 
+  requiredMountSize: 1
+  damageType: 0
+  baseDamage: 1
+  fireRate: 1
+  ammoType: {fileID: 11400000, guid: 820451d59c1b29149bdec0d8127e7dba, type: 2}
+  firingMode: 1
+  burstShotCount: 3
+  delayBetweenBursts: 0.5
+  chargeTime: 1
+  fullChargeDamageMultiplier: 2.5
+  spreadAngle: 2
+  recoilPerShot: 0.5
+  recoilRecoveryRate: 5
+  reactorHeatPerShot: 5
+  magazineSize: 0
+  reloadTime: 2
+  maxWeaponHeat: 0
+  weaponHeatPerShot: 0
+  weaponCoolingRate: 0
+  overheatCooldownDuration: 0
+  isHitscan: 0
+  isBeamWeapon: 0
+  projectileCount: 1
+  muzzleFlashEffect: {fileID: 0}
+  fireSound: {fileID: 0}
+  chargeSound: {fileID: 0}
+  overheatSound: {fileID: 0}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce62361f7e36ea348bfbf1ffcbf92648, type: 3}
+  m_Name: GoreBoom
+  m_EditorClassIdentifier: 
+  explosionEffect: {fileID: 7350295349602176580, guid: 4953fe07c52dc1e4d8c6a1d02d895809, type: 3}
+  explosionLeftovers: {fileID: 0}
+  shapeType: 0
+  explosionDamage: 150
+  explosionForce: 100
+  followDuration: 9999
+  followSpeed: 10
+  shrinkExplosionOnDestroy: 1
+  explosionDuration: 30
+  explosionVisualScale: 0.8
+  explosionGrowthTime: 10
+  explosionDyingTime: 60
+  explosionDissipateMutliplier: 2
+  shrinkEffectOnDestroy: 1
+  effectDuration: 0
+  effectRadius: 3
+  effectGrowthTime: 0.3
+  effectDyingTime: 20
+  effectDissipateMutliplier: 3
+  explosionHitRadius: 17
+  boxDimensions: {x: 0, y: 0}
+  polygonShapePrefab: {fileID: 0}
+  stages: 1
+  stageInterval: 0
+  stageMultiplier: 1
+  stageRadius: 1

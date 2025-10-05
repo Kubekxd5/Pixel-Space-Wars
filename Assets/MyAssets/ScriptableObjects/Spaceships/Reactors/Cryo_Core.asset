@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a537d46c3809384a961289a349f4fde, type: 3}
+  m_Name: Cryo_Core
+  m_EditorClassIdentifier: 
+  reactorName: Standard Cryo Core
+  reactorSprite: {fileID: 21300000, guid: 532e9ac4f060a0f4d980a4a33fd452c7, type: 3}
+  reactorDescription: A hyper-efficient engine that subverts thermodynamics. Instead
+    of generating heat, it consumes a finite reserve of Cryo-Fuel. Immune to overheating,
+    it rewards precise, all-in burst tactics, but leaves the pilot vulnerable during
+    its long recharge cycle.
+  reactorType: 6
+  maxTemperature: 100
+  criticalTemperature: 102
+  heatBonusPoint: 1
+  heatGenerationRate: 0
+  heatScalingFactor: 0
+  passiveCoolingRate: 5
+  passiveCoolingDelay: 5
+  manualVentRate: 0
+  shutdownCoolingRate: 10
+  shutdownHeatVentAmount: 0
+  manualVentCooldown: 0
+  overheatDelay: 0
+  shutdownDelay: 10
+  shutdownCooldown: 5
+  recoveryCondition: 1
+  criticalDelay: 9999
+  meltdownDelay: 0
+  typeModifiers:
+    boostHeatMultiplier: 0.01
+    shieldHeatMultiplier: 1
+    weaponHeatMultiplier: 0
+    abilityHeatMultiplier: 0.1
+  meltdownDeathColor: {r: 0, g: 1, b: 0.99020815, a: 1}
+  wreckCooldownColor: {r: 0, g: 0.15622032, b: 0.3773585, a: 1}
+  meltdownDeathMaterialIndex: 4
+  meltdownEffect: {fileID: 4169775102580114741, guid: 377c771c450da164b982cb874a4782f5, type: 3}
+  shipMiniturizesAfterDeath: 0
+  miniaturizationTime: 1
+  wreckCoolTime: 5
+  specialBehaviors:
+  - {fileID: 11400000, guid: 24d3f8a6abf59e64fb8f0080dbfa3534, type: 2}
+  - {fileID: 11400000, guid: 8a3e0063821eaa4419d075f5bea1c8ad, type: 2}
